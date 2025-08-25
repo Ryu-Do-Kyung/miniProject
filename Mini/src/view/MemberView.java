@@ -18,6 +18,7 @@ public class MemberView {
 	public MemberVO showLogin() {
 		System.out.println("=====로그인=====");
 		System.out.print("ID입력 : ");
+		System.out.println("==========");
 		String id = sc.next();
 		System.out.print("PW입력 : ");
 		String pw = sc.next();
